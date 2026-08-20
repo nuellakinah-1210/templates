@@ -126,6 +126,46 @@
         padding: 20px;
       }
     }
+    html {
+      scroll-behavior: smooth;
+    }
+    .link-btn {
+      text-align: center;
+      padding: 10px 20px;
+      background-color: #3a506b;
+      border-radius: 5px;
+      color: aliceblue;
+      text-decoration: none;
+    }
+    .link-btn:hover {
+      cursor: pointer;
+      background-color:#bdb21d;
+    }
+    #html {
+
+      display: flex;
+       flex-direction: column;
+
+    }
+    pre {
+      background-color: #333;
+      color: white;
+    }
+    #back-btn {
+       text-align: center;
+      padding: 10px 20px;
+      background-color: #3a506b;
+      border-radius: 5px;
+      color: aliceblue;
+      text-decoration: none;
+      display: flex;
+      margin: auto;
+    }
+    #back-btn:hover {
+       cursor: pointer;
+      background-color:#bdb21d;
+    }
+    
   </style>
 </head>
 <body class="right-sidebar is-preload">
@@ -133,7 +173,7 @@
 <!-- Main Content -->
 <div id="main">
   <section>
-    <header class="major">
+    <header class="major" id="major">
       <h1>Our Courses</h1>
     </header>
     <p>
@@ -146,30 +186,64 @@
       <div class="course-card">
         <h3>💻 JavaScript</h3>
         <p>Learn the fundamentals of JavaScript, the language of the web. Build interactive websites and dynamic applications.</p>
-      </div>
+       <a href="" class="link-btn">learn more!</a>
+       </div>
       <div class="course-card">
         <h3>🎨 CSS</h3>
         <p>Master styling and layouts with CSS. Create visually stunning, responsive designs for modern web applications.</p>
+      <a href="" class="link-btn">learn more!</a>
       </div>
       <div class="course-card">
         <h3>🌐 HTML</h3>
         <p>Understand the building blocks of the web with HTML. Learn how to structure content and create accessible pages.</p>
-      </div>
-      <div class="course-card">
-        <h3>📊 Business Administration</h3>
-        <p>Develop leadership, management, and organizational skills to thrive in today’s competitive business environment.</p>
-      </div>
-      <div class="course-card">
-        <h3>⚙️ Engineering</h3>
-        <p>Explore innovative engineering concepts and gain hands-on experience in solving real-world technical challenges.</p>
-      </div>
-      <div class="course-card">
-        <h3>🎭 Arts & Humanities</h3>
-        <p>Engage with culture, history, and creativity. Build critical thinking and communication skills through the arts.</p>
+       <a href="#syt" class="link-btn">learn more!</a>
       </div>
     </div>
   </section>
+  <section id="html">
+    <div class="html-div">
+      <h3>HTML Fundamentals</h3>
+      <h4>These are some of the topics we shall enter</h4>
+      <ul>
+        <li>HTML Elements</li>
+        <li>HTML Syntax</li>
+        <li>Semantic HTML</li>
+        <li>Links and Images</li>
+        <li>External and Internal CSS</li>
+        <li>Forms and Buttons</li>
+      </ul>
+    </div>
+    <div class="HTML-Details">
+      <h3>HTML Elements</h3>
+      <p>We use HTML elements as building blocks for our websites and applications.</p>
+      <p>HTML is written as a markup language for modern browsers and web applications</p>
+      <p>There are more than 100 HTML elements and almost all of them require opening tags and closing tags.</p>
+      <p>Attributes add more functionality to HTML elements and are written within the opening tag.</p>
+      <h4>Here is an example of an image within a div.</h4>
+      <pre>
+      <code>
+        &lt;div&gt;
+          &lt;img src="1.jpg"&gt;
+        &lt;/div&gt;
+      </code>
+    </pre>
+    <h3 id="syt">HTML Syntax</h3>
+    <p>Syntax can refeer to the grammatical rules of a programming language.</p>
+    <p>HTML is almost exclusively written using alphabetical characters, symbols and numbers.</p>
+    <p>The main symbols we use to write HTML are &lt; for the opening tag and &gt; for the closing tag with a / symbol.</p>
+    <p>Not all HTML elements have closing tags, there are a few exceptions.</p>
+    <h4>Examples of HTML elements that do not have closing tags</h4>
+    <pre>
+      <code>
+        &lt;img src="2.jpg"&gt;
+        &lt;!DOCTYPE html&gt;
+      </code>
+    </pre>
+    </div>
+  </section>
+  <button id="back-btn" onclick="document.getElementById('major').scrollIntoView({behavior: 'smooth'});">back to top</button>
 </div>
+
 
 <!-- Right Sidebar -->
 <div id="right-sidebar">
