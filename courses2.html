@@ -1,0 +1,165 @@
+<style>
+  /* Shared Course Section Styling */
+  .course-section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 25px;
+    margin: 30px 0;
+    transition: transform 0.3s;
+  }
+  .course-section:hover {
+    transform: translateY(-5px);
+  }
+  .course-section h3 {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: #3a506b;
+    border-bottom: 2px solid #3a506b;
+    padding-bottom: 5px;
+  }
+  .course-section h4 {
+    color: #1e2a38;
+    margin-top: 15px;
+  }
+  .course-section p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+  }
+  .course-section ul {
+    list-style: disc;
+    margin-left: 20px;
+    color: #333;
+  }
+  .course-section pre {
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+  }
+  .back-btn {
+    display: block;
+    margin: 20px auto 0;
+    text-align: center;
+    padding: 10px 20px;
+    background-color: #3a506b;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.3s;
+  }
+  .back-btn:hover {
+    cursor: pointer;
+    background-color: #bdb21d;
+  }
+</style>
+<section id="html" class="course-section">
+  <h3>🌐 HTML Fundamentals</h3>
+  <h4>Topics we shall cover:</h4>
+  <ul>
+    <li>HTML Elements</li>
+    <li>HTML Syntax</li>
+    <li>Semantic HTML</li>
+    <li>Links and Images</li>
+    <li>External and Internal CSS</li>
+    <li>Forms and Buttons</li>
+  </ul>
+
+  <h4>HTML Elements</h4>
+  <p>HTML elements are the building blocks of web pages. They define structure and meaning.</p>
+  <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre>
+
+  <h4>HTML Syntax</h4>
+  <p>Syntax refers to the rules of writing HTML. Tags are enclosed in <code>&lt; &gt;</code> brackets.</p>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+  <h4>Semantic HTML</h4>
+  <p>Semantic elements like <code>&lt;header&gt;</code>, <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> give meaning to content.</p>
+
+  <h4>Links and Images</h4>
+  <pre><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;
+&lt;img src="logo.png" alt="Ore Academy Logo"&gt;</code></pre>
+
+  <h4>Forms and Buttons</h4>
+  <pre><code>&lt;form&gt;
+  &lt;input type="text" name="fullname"&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+  <a href="#major" class="back-btn">⬆ Back to Top</a>
+</section>
+<section id="css" class="course-section">
+  <h3>🎨 CSS Fundamentals</h3>
+  <h4>Topics we shall cover:</h4>
+  <ul>
+    <li>Selectors and Properties</li>
+    <li>Colors, Fonts, and Text Styling</li>
+    <li>Box Model</li>
+    <li>Flexbox and Grid</li>
+    <li>Responsive Design</li>
+    <li>Animations and Transitions</li>
+  </ul>
+
+  <h4>Selectors and Properties</h4>
+  <pre><code>p { color: blue; font-size: 16px; }</code></pre>
+
+  <h4>Box Model</h4>
+  <p>Every element is a box with content, padding, border, and margin.</p>
+
+  <h4>Flexbox and Grid</h4>
+  <pre><code>.container { display: flex; justify-content: space-between; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; }</code></pre>
+
+  <h4>Responsive Design</h4>
+  <pre><code>@media (max-width: 768px) {
+  body { font-size: 14px; }
+}</code></pre>
+
+  <h4>Animations and Transitions</h4>
+  <pre><code>button { transition: background 0.3s; }
+button:hover { background: #5c7ea5; }</code></pre>
+
+  <a href="#major" class="back-btn">⬆ Back to Top</a>
+</section>
+<section id="javascript" class="course-section">
+  <h3>💻 JavaScript Fundamentals</h3>
+  <h4>Topics we shall cover:</h4>
+  <ul>
+    <li>Variables and Data Types</li>
+    <li>Functions</li>
+    <li>DOM Manipulation</li>
+    <li>Events</li>
+    <li>ES6+ Features</li>
+    <li>APIs and Fetch</li>
+  </ul>
+
+  <h4>Variables and Data Types</h4>
+  <pre><code>let name = "Nuella";
+const age = 20;</code></pre>
+
+  <h4>Functions</h4>
+  <pre><code>function greet() {
+  alert("Welcome to Ore Academy!");
+}</code></pre>
+
+  <h4>DOM Manipulation</h4>
+  <pre><code>document.getElementById("major").innerHTML = "Updated Title";</code></pre>
+
+  <h4>Events</h4>
+  <pre><code>document.getElementById("back-btn").addEventListener("click", function() {
+  alert("Back to top clicked!");
+});</code></pre>
+
+  <h4>APIs and Fetch</h4>
+  <pre><code>fetch("data.json")
+  .then(response => response.json())
+  .then(data => console.log(data));</code></pre>
+
+  <a href="#major" class="back-btn">⬆ Back to Top</a>
+</section>
